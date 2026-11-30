@@ -1,10 +1,11 @@
 ---
 lang_es_url: foto-destacada.html#foto-destacada
 ---
-<!-- MarkOWiHu Photographer Featured Photo(s) EN ver 1.0 30-11-2026 -->
+<!-- MarkOWiHu Photographer Featured Photo(s) EN ver 1.1 30-11-2026 -->
 <!-- 
   CHANGE LOG:
-  • 30/11/2026 Ver 1.0 - Initial creation of bilingual Featured Photo(s) visual journal (featured-photo.html) powered by _data/featured-en.yml. Supports automatic 1- or 2-photo spotlight detection and reverse-chronological archive grid.
+  • 30/11/2026 Ver 1.0 - Initial creation of bilingual Featured Photo(s) visual journal (featured-photo.html) powered by _data/featured-en.yml.
+  • 30/11/2026 Ver 1.1 - Updated spotlight diptych layout to stack full-width vertically by default for horizontal pairs, retaining side-by-side 2-column layout only when orientation is set to "portrait".
 -->
 <!DOCTYPE html>
 <html lang="en">
@@ -65,9 +66,13 @@ lang_es_url: foto-destacada.html#foto-destacada
         }
         .spotlight-diptych {
             display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.75rem;
+            margin: 1.5rem 0;
+        }
+        .spotlight-diptych.portrait-pair {
             grid-template-columns: repeat(2, 1fr);
             gap: 1.25rem;
-            margin: 1.5rem 0;
         }
         .spotlight-diptych img {
             width: 100%;
@@ -146,7 +151,7 @@ lang_es_url: foto-destacada.html#foto-destacada
             font-size: 0.86rem;
         }
         @media (max-width: 720px) {
-            .spotlight-diptych,
+            .spotlight-diptych.portrait-pair,
             .archive-grid {
                 grid-template-columns: 1fr;
             }
@@ -187,18 +192,18 @@ lang_es_url: foto-destacada.html#foto-destacada
                 </p>
 
                 {% if latest.image_2 and latest.image_2 != "" %}
-                    <div class="spotlight-diptych">
+                    <div class="spotlight-diptych{% if latest.orientation == 'portrait' %} portrait-pair{% endif %}">
                         <div class="protected-frame">
-                            <img src="{{ latest.image_1 }}" alt="{{ latest.alt_1 }}" loading="eager" width="1920" height="1280">
+                            <img src="{{ latest.image_1 }}" alt="{{ latest.alt_1 }}" loading="eager" {% if latest.orientation == 'portrait' %}width="1280" height="1920"{% else %}width="1920" height="1280"{% endif %}>
                         </div>
                         <div class="protected-frame">
-                            <img src="{{ latest.image_2 }}" alt="{{ latest.alt_2 }}" loading="eager" width="1920" height="1280">
+                            <img src="{{ latest.image_2 }}" alt="{{ latest.alt_2 }}" loading="eager" {% if latest.orientation == 'portrait' %}width="1280" height="1920"{% else %}width="1920" height="1280"{% endif %}>
                         </div>
                     </div>
                 {% else %}
                     <div class="spotlight-single">
                         <div class="protected-frame">
-                            <img src="{{ latest.image_1 }}" alt="{{ latest.alt_1 }}" loading="eager" width="1920" height="1280">
+                            <img src="{{ latest.image_1 }}" alt="{{ latest.alt_1 }}" loading="eager" {% if latest.orientation == 'portrait' %}width="1280" height="1920"{% else %}width="1920" height="1280"{% endif %}>
                         </div>
                     </div>
                 {% endif %}
@@ -223,12 +228,12 @@ lang_es_url: foto-destacada.html#foto-destacada
                             <article class="archive-card">
                                 {% if item.image_2 and item.image_2 != "" %}
                                     <div class="archive-thumbs diptych">
-                                        <img src="{{ item.image_1 }}" alt="{{ item.alt_1 }}" loading="lazy" width="1920" height="1280">
-                                        <img src="{{ item.image_2 }}" alt="{{ item.alt_2 }}" loading="lazy" width="1920" height="1280">
+                                        <img src="{{ item.image_1 }}" alt="{{ item.alt_1 }}" loading="lazy" {% if item.orientation == 'portrait' %}width="1280" height="1920"{% else %}width="1920" height="1280"{% endif %}>
+                                        <img src="{{ item.image_2 }}" alt="{{ item.alt_2 }}" loading="lazy" {% if item.orientation == 'portrait' %}width="1280" height="1920"{% else %}width="1920" height="1280"{% endif %}>
                                     </div>
                                 {% else %}
                                     <div class="archive-thumbs single">
-                                        <img src="{{ item.image_1 }}" alt="{{ item.alt_1 }}" loading="lazy" width="1920" height="1280">
+                                        <img src="{{ item.image_1 }}" alt="{{ item.alt_1 }}" loading="lazy" {% if item.orientation == 'portrait' %}width="1280" height="1920"{% else %}width="1920" height="1280"{% endif %}>
                                     </div>
                                 {% endif %}
 
