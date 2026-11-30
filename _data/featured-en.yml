@@ -1,0 +1,34 @@
+# MarkOWiHu Photographer • Featured Photo(s) Data (EN)
+# Always add the newest entry at the TOP of this file.
+# Leave image_2 and alt_2 blank ("") for a single-photograph post.
+
+- title: "Exhibition Visit: Gallery Wall & Hall Perspective"
+  date: "26 November 2026"
+  location: "Alicante, Spain"
+  image_1: "images/featured-images/2026-11-26_121952_3-2_webp_1920p_85pc.webp"
+  alt_1: "Seven vibrant color portrait photographs arranged on a white gallery wall with exhibition plaques | Featured Photo(s) | MarkOWiHu Photographer • markowihu.es"
+  image_2: "images/featured-images/2026-11-26_dsc_0528_webp_1920p_85pc.webp"
+  alt_2: "Black-and-white interior perspective of an exhibition gallery hall with framed photographs and track lighting | Featured Photo(s) | MarkOWiHu Photographer • markowihu.es"
+  fotoapp_url: ""
+  summary: |
+    Two perspectives from a recent photography exhibition visit—pairing a close look at a vivid seven-portrait wall arrangement with a monochrome view down the main gallery hall.
+  story: |
+    Replace this placeholder text with your English narrative for the diptych. You can write two or three paragraphs separated by a blank line.
+
+    Second paragraph goes here—for example, noting the venue, what drew your eye to the sequence of portraits on the wall, and how the monochrome wide shot captures the architectural rhythm of the exhibition space.
+
+# -------------------------------------------------------------------
+# COPY-PASTE TEMPLATE FOR FUTURE ENTRIES (Insert at top of file)
+# -------------------------------------------------------------------
+# - title: "Title of Photograph"
+#   date: "DD Month YYYY"
+#   location: "Alicante province, Spain"
+#   image_1: "images/featured-images/YYYY-MM-DD_filename.webp"
+#   alt_1: "Descriptive alt text | Featured Photo(s) | MarkOWiHu Photographer • markowihu.es"
+#   image_2: ""
+#   alt_2: ""
+#   fotoapp_url: ""
+#   summary: |
+#     Two-sentence summary displayed once this entry moves into the growing archive.
+#   story: |
+#     Full narrative paragraphs displayed while this entry is in the top spotlight.

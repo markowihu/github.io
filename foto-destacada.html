@@ -1,0 +1,277 @@
+---
+lang_en_url: featured-photo.html#featured-photo
+---
+<!-- MarkOWiHu Fotógrafo Foto(s) destacada(s) ES ver 1.0 30-11-2026 -->
+<!-- 
+  REGISTRO DE CAMBIOS:
+  • 30/11/2026 Ver 1.0 - Creación inicial del cuaderno visual bilingüe Foto(s) destacada(s) (foto-destacada.html) gestionado mediante _data/featured-es.yml. Detección automática de 1 o 2 fotografías y archivo creciente en orden cronológico inverso.
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foto(s) destacada(s) | MarkOWiHu Fotógrafo</title>
+    <meta name="description" content="Un cuaderno visual periódico de MarkOWiHu que destaca una o dos fotografías recientes junto con las historias, los lugares y las observaciones que hay detrás de ellas.">
+    <link rel="canonical" href="https://markowihu.es/foto-destacada.html">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Open Graph / Redes Sociales -->
+    <meta property="og:title" content="Foto(s) destacada(s) | MarkOWiHu Fotógrafo">
+    <meta property="og:description" content="Un cuaderno visual periódico que destaca una o dos fotografías recientes junto con las historias, los lugares y las observaciones que hay detrás de ellas.">
+    <meta property="og:image" content="https://markowihu.es/{{ site.data.featured-es[0].image_1 }}">
+    <meta property="og:url" content="https://markowihu.es/foto-destacada.html">
+    <meta property="og:type" content="website">
+
+    <style>
+        .featured-spotlight {
+            margin: 2rem 0 3.5rem 0;
+            padding-bottom: 2.5rem;
+            border-bottom: 1px solid #e5e5e5;
+        }
+        .spotlight-badge {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #555;
+            background: #f3f3f3;
+            padding: 0.25rem 0.65rem;
+            border-radius: 3px;
+            margin-bottom: 0.75rem;
+        }
+        .spotlight-title {
+            font-size: 1.55rem;
+            margin: 0 0 0.35rem 0;
+            color: #111;
+        }
+        .spotlight-meta {
+            font-size: 0.9rem;
+            color: #666;
+            margin: 0 0 1.5rem 0;
+        }
+        .spotlight-single {
+            text-align: center;
+            margin: 1.5rem 0;
+        }
+        .spotlight-single img {
+            max-width: 100%;
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            display: block;
+        }
+        .spotlight-diptych {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.25rem;
+            margin: 1.5rem 0;
+        }
+        .spotlight-diptych img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            display: block;
+        }
+        .spotlight-story {
+            line-height: 1.75;
+            color: #333;
+            margin-top: 1.5rem;
+        }
+        .spotlight-story p {
+            margin: 0 0 1rem 0;
+        }
+        .fotoapp-stack-link {
+            margin-top: 1.25rem;
+            font-size: 0.94rem;
+        }
+        .featured-archive-section {
+            margin-top: 2.5rem;
+        }
+        .featured-archive-section h2 {
+            font-size: 1.45rem;
+            margin-bottom: 1.5rem;
+        }
+        .archive-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+        }
+        .archive-card {
+            background: #fafafa;
+            border: 1px solid #ececec;
+            border-radius: 4px;
+            padding: 1.15rem;
+            display: flex;
+            flex-direction: column;
+        }
+        .archive-thumbs.single img {
+            width: 100%;
+            height: auto;
+            border-radius: 3px;
+            display: block;
+        }
+        .archive-thumbs.diptych {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.6rem;
+        }
+        .archive-thumbs.diptych img {
+            width: 100%;
+            height: auto;
+            border-radius: 3px;
+            display: block;
+        }
+        .archive-meta {
+            font-size: 0.82rem;
+            color: #666;
+            margin: 0.85rem 0 0.3rem 0;
+        }
+        .archive-card h3 {
+            font-size: 1.12rem;
+            margin: 0 0 0.5rem 0;
+            color: #111;
+        }
+        .archive-summary p {
+            font-size: 0.93rem;
+            line-height: 1.6;
+            color: #444;
+            margin: 0;
+        }
+        .archive-fotoapp {
+            margin-top: 0.75rem;
+            font-size: 0.86rem;
+        }
+        @media (max-width: 720px) {
+            .spotlight-diptych,
+            .archive-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+{% include header-es.html %}
+{% include nav-es.html %}
+
+<main role="main" id="main-content">
+    <section id="foto-destacada" class="section-block">
+        <h1>Foto(s) destacada(s)</h1>
+        <p class="section-lead" style="font-size: 1.05rem; line-height: 1.7; color: #333; margin-bottom: 1.5rem;">
+            Un cuaderno visual periódico que destaca una o dos fotografías recientes junto con las historias, los lugares y las observaciones que hay detrás de ellas.
+        </p>
+
+        {% assign entries = site.data.featured-es %}
+        {% if entries and entries.size > 0 %}
+            {% assign latest = entries[0] %}
+
+            <!-- Destacada Principal: Última entrega (Detección automática de 1 o 2 fotos) -->
+            <article class="featured-spotlight">
+                <span class="spotlight-badge">
+                    {% if latest.image_2 and latest.image_2 != "" %}
+                        Destacadas actualmente &bull; Díptico
+                    {% else %}
+                        Destacada actualmente
+                    {% endif %}
+                </span>
+
+                <h2 class="spotlight-title">{{ latest.title }}</h2>
+                <p class="spotlight-meta">
+                    {{ latest.date }}{% if latest.location and latest.location != "" %} &bull; {{ latest.location }}{% endif %}
+                </p>
+
+                {% if latest.image_2 and latest.image_2 != "" %}
+                    <div class="spotlight-diptych">
+                        <div class="protected-frame">
+                            <img src="{{ latest.image_1 }}" alt="{{ latest.alt_1 }}" loading="eager" width="1920" height="1280">
+                        </div>
+                        <div class="protected-frame">
+                            <img src="{{ latest.image_2 }}" alt="{{ latest.alt_2 }}" loading="eager" width="1920" height="1280">
+                        </div>
+                    </div>
+                {% else %}
+                    <div class="spotlight-single">
+                        <div class="protected-frame">
+                            <img src="{{ latest.image_1 }}" alt="{{ latest.alt_1 }}" loading="eager" width="1920" height="1280">
+                        </div>
+                    </div>
+                {% endif %}
+
+                <div class="spotlight-story">
+                    {{ latest.story | markdownify }}
+                </div>
+
+                {% if latest.fotoapp_url and latest.fotoapp_url != "" %}
+                    <p class="fotoapp-stack-link">
+                        <a href="{{ latest.fotoapp_url }}" target="_blank" rel="noopener noreferrer">Ver más fotografías de esta serie en Fotoapp &rarr;</a>
+                    </p>
+                {% endif %}
+            </article>
+
+            <!-- Archivo Creciente (Orden cronológico inverso) -->
+            {% if entries.size > 1 %}
+                <section class="featured-archive-section" id="archivo-destacadas">
+                    <h2>Entregas anteriores</h2>
+                    <div class="archive-grid">
+                        {% for item in entries offset:1 %}
+                            <article class="archive-card">
+                                {% if item.image_2 and item.image_2 != "" %}
+                                    <div class="archive-thumbs diptych">
+                                        <img src="{{ item.image_1 }}" alt="{{ item.alt_1 }}" loading="lazy" width="1920" height="1280">
+                                        <img src="{{ item.image_2 }}" alt="{{ item.alt_2 }}" loading="lazy" width="1920" height="1280">
+                                    </div>
+                                {% else %}
+                                    <div class="archive-thumbs single">
+                                        <img src="{{ item.image_1 }}" alt="{{ item.alt_1 }}" loading="lazy" width="1920" height="1280">
+                                    </div>
+                                {% endif %}
+
+                                <p class="archive-meta">
+                                    {{ item.date }}{% if item.location and item.location != "" %} &bull; {{ item.location }}{% endif %}
+                                </p>
+                                <h3>{{ item.title }}</h3>
+
+                                <div class="archive-summary">
+                                    {% if item.summary and item.summary != "" %}
+                                        {{ item.summary | markdownify }}
+                                    {% else %}
+                                        <p>{{ item.story | strip_html | truncatewords: 35 }}</p>
+                                    {% endif %}
+                                </div>
+
+                                {% if item.fotoapp_url and item.fotoapp_url != "" %}
+                                    <p class="archive-fotoapp">
+                                        <a href="{{ item.fotoapp_url }}" target="_blank" rel="noopener noreferrer">Más en Fotoapp &rarr;</a>
+                                    </p>
+                                {% endif %}
+                            </article>
+                        {% endfor %}
+                    </div>
+                </section>
+            {% endif %}
+        {% endif %}
+    </section>
+
+    <div class="bottom-nav-jumps">
+        <a href="#foto-destacada" class="jump-content">Inicio del contenido &uarr;</a>
+        <span class="divider">|</span>
+        <a href="#banner-header" class="jump-menu">Menú principal &uarr;</a>
+    </div>
+</main>
+
+{% include footer-es.html %}
+
+</div>
+
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e26e7a5dca02475a919bab32ec3809d4"}'></script>
+<!-- End Cloudflare Web Analytics -->
+
+</body>
+</html>

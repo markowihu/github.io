@@ -1,0 +1,34 @@
+# MarkOWiHu Fotógrafo • Datos de Foto(s) destacada(s) (ES)
+# Añada siempre la entrega más reciente al PRINCIPIO de este archivo.
+# Deje image_2 y alt_2 en blanco ("") para una entrada de una sola fotografía.
+
+- title: "Visita a la exposición: mural de retratos y sala"
+  date: "26 de noviembre de 2026"
+  location: "Alicante, España"
+  image_1: "images/featured-images/2026-11-26_121952_3-2_webp_1920p_85pc.webp"
+  alt_1: "Siete retratos fotográficos en color dispuestos sobre una pared blanca de galería con cartelas | Foto(s) destacada(s) | MarkOWiHu Fotógrafo • markowihu.es"
+  image_2: "images/featured-images/2026-11-26_dsc_0528_webp_1920p_85pc.webp"
+  alt_2: "Perspectiva interior en blanco y negro de una sala de exposiciones con fotografías enmarcadas e iluminación de riel | Foto(s) destacada(s) | MarkOWiHu Fotógrafo • markowihu.es"
+  fotoapp_url: ""
+  summary: |
+    Dos miradas de una reciente visita a una exposición fotográfica: un primer plano de una serie de siete retratos en color junto a una vista general en blanco y negro de la sala.
+  story: |
+    Sustituya este texto provisional por su relato en español para este díptico. Puede escribir dos o tres párrafos separados por una línea en blanco.
+
+    El segundo párrafo va aquí —por ejemplo, comentando la sala, lo que le llamó la atención de la composición de retratos en la pared y cómo la toma amplia en blanco y negro recoge la arquitectura del espacio expositivo.
+
+# -------------------------------------------------------------------
+# PLANTILLA PARA FUTURAS ENTREGAS (Insertar al principio del archivo)
+# -------------------------------------------------------------------
+# - title: "Título de la fotografía"
+#   date: "DD de mes de AAAA"
+#   location: "Provincia de Alicante, España"
+#   image_1: "images/featured-images/AAAA-MM-DD_nombre-archivo.webp"
+#   alt_1: "Texto alternativo descriptivo | Foto(s) destacada(s) | MarkOWiHu Fotógrafo • markowihu.es"
+#   image_2: ""
+#   alt_2: ""
+#   fotoapp_url: ""
+#   summary: |
+#     Resumen breve de dos frases que se mostrará cuando esta entrega pase al archivo.
+#   story: |
+#     Relato completo que se mostrará mientras esta entrega ocupe el espacio destacado principal.
