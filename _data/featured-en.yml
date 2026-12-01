@@ -1,0 +1,39 @@
+# MarkOWiHu Photographer • Featured Photo(s) Data (EN)
+# Always add the newest entry at the TOP of this file.
+# Leave image_2 and alt_2 blank ("") for a single-photograph post.
+# Landscape diptychs stack vertically by default; set orientation: "portrait" only when pairing two vertical photos.
+
+- title: "Exhibition Visit in Alcoy: Portraits of Africa & Asia and the 65th Photographic Salon"
+  date: "26 November 2026"
+  location: "Alcoy, Alicante, Spain"
+  orientation: "landscape"
+  image_1: "images/featured-images/2026-11-26_121952_3-2_webp_1920p_85pc.webp"
+  alt_1: "Seven vibrant color portrait photographs from the Africa and Asia exhibition arranged on a white gallery wall in Sala A at Fundación Mutua Levante, Alcoy | Featured Photo(s) | MarkOWiHu Photographer • markowihu.es"
+  image_2: "images/featured-images/2026-11-26_dsc_0528_webp_1920p_85pc.webp"
+  alt_2: "Black-and-white interior perspective of Sala B hosting the 65th Salón Fotográfico de Alcoy with framed photographs and track lighting | Featured Photo(s) | MarkOWiHu Photographer • markowihu.es"
+  fotoapp_url: "https://the.fotoapp.co/app/post?postId=20261130184957-6hlHTu4xrVg9wivQx2cbqB48WR22-P1YGNVCp"
+  summary: |
+    Two contrasting views from a visit to Fundación Mutua Levante in Alcoy: vivid color portraits from Africa and Asia in Sala A paired with the 65.º Salón Fotográfico de Alcoy in Sala B, where a winning architectural series titled Cicatrices (Scars) stood out.
+  story: |
+    During a recent visit to Alcoy in the interior of Alicante province, I stopped by Fundación Mutua Levante (Plaza de España, 16), an impressive cultural centre with modern, avant-garde exhibition spaces that I only wish I had discovered sooner. This diptych pairs two very different rooms from that afternoon: a sequence of vibrant color portraits from the Africa and Asia exhibition in Sala A, alongside a  wide perspective of Sala B, hosting the 65.º Salón Fotográfico de Alcoy, organized by the *Asociación Fotográfica Alcoyana*.
+
+    The annual Alcoy salon brings together prize-winning and selected works across a broad range of styles and visual approaches. Among the highlights in Sala B was the winning four-photograph series centered on the theme Cicatrices (Scars), which explores the physical marks left behind by building demolition, architectural reconstruction, and urban renovation—a subject closely attuned to my own interest in built form and changing cityscapes.
+
+    Beyond the quality of the photography and the clean gallery lighting, what left the strongest impression was the genuine warmth and attentiveness of the team—both at the reception desk and from the gallery supervisor passing through the rooms, offering a level of courtesy rarely encountered. If you are in Alcoy, the [65.º Salón Fotográfico de Alcoy](https://fundacionmutualevante.org/exposiciones/65o-salon-fotografico-de-alcoy/) runs until 7 January 2027 (open 10:00–13:00 and 17:00–20:00 h).
+
+# -------------------------------------------------------------------
+# COPY-PASTE TEMPLATE FOR FUTURE ENTRIES (Insert at top of file)
+# -------------------------------------------------------------------
+# - title: "Title of Photograph"
+#   date: "DD Month YYYY"
+#   location: "Alicante province, Spain"
+#   orientation: "landscape"
+#   image_1: "images/featured-images/YYYY-MM-DD_filename.webp"
+#   alt_1: "Descriptive alt text | Featured Photo(s) | MarkOWiHu Photographer • markowihu.es"
+#   image_2: ""
+#   alt_2: ""
+#   fotoapp_url: ""
+#   summary: |
+#     Two-sentence summary displayed once this entry moves into the growing archive.
+#   story: |
+#     Full narrative paragraphs displayed while this entry is in the top spotlight.

@@ -1,0 +1,39 @@
+# MarkOWiHu Fotógrafo • Datos de Foto(s) destacada(s) (ES)
+# Añada siempre la entrega más reciente al PRINCIPIO de este archivo.
+# Deje image_2 y alt_2 en blanco ("") para una entrada de una sola fotografía.
+# Los dípticos horizontales se apilan en vertical por defecto; indique orientation: "portrait" solo al emparejar dos fotos verticales.
+
+- title: "Visita cultural en Alcoy: retratos de África y Asia y 65.º Salón Fotográfico"
+  date: "26 de noviembre de 2026"
+  location: "Alcoy (Alicante), España"
+  orientation: "landscape"
+  image_1: "images/featured-images/2026-11-26_121952_3-2_webp_1920p_85pc.webp"
+  alt_1: "Siete retratos fotográficos en color de la exposición sobre África y Asia dispuestos en la pared de la Sala A de la Fundación Mutua Levante en Alcoy | Foto(s) destacada(s) | MarkOWiHu Fotógrafo • markowihu.es"
+  image_2: "images/featured-images/2026-11-26_dsc_0528_webp_1920p_85pc.webp"
+  alt_2: "Perspectiva interior en blanco y negro de la Sala B con el 65.º Salón Fotográfico de Alcoy, obras enmarcadas e iluminación de riel | Foto(s) destacada(s) | MarkOWiHu Fotógrafo • markowihu.es"
+  fotoapp_url: "https://the.fotoapp.co/app/post?postId=20261130184957-6hlHTu4xrVg9wivQx2cbqB48WR22-P1YGNVCp"
+  summary: |
+    Dos miradas de una visita a la Fundación Mutua Levante en Alcoy: los retratos en color de África y Asia en la Sala A junto al 65.º Salón Fotográfico de Alcoy en la Sala B, donde destacó una serie ganadora sobre arquitectura titulada *Cicatrices*.
+  story: |
+    En una reciente visita a Alcoy, en el interior de la provincia de Alicante, tuve ocasión de conocer la Fundación Mutua Levante (Plaza de España, 16), un espacio cultural magnífico con instalaciones vanguardistas del que solo lamento no haberlo descubierto antes. Este díptico recoge dos ambientes muy distintos de aquella jornada: por un lado, un conjunto de expresivos retratos en color de la muestra dedicada a África y Asia en la Sala A; por otro, una vista general de la Sala B, que acoge el 65.º Salón Fotográfico de Alcoy, organizado por la Asociación Fotográfica Alcoyana.
+
+    El certamen alcoyano reúne una cuidada selección de obras premiadas y finalistas que reflejan estilos y miradas muy diversas. Entre las propuestas de la Sala B llamó especialmente mi atención la serie ganadora de cuatro fotografías en torno al concepto *Cicatrices*, dedicada a las huellas visuales que dejan el derribo, la reconstrucción y la rehabilitación arquitectónica, una temática muy cercana a mi propio interés por la geometría urbana y la transformación de los edificios.
+
+    Más allá del nivel de las exposiciones y del cuidado montaje de las salas, cabe destacar la cercanía y amabilidad del personal —tanto en el mostrador de recepción como por parte del responsable que recorría la sala—, con un grado de cortesía poco habitual. Quienes se acerquen por Alcoy pueden visitar el [65.º Salón Fotográfico de Alcoy](https://fundacionmutualevante.org/exposiciones/65o-salon-fotografico-de-alcoy/) hasta el 7 de enero de 2027, en horario de 10:00 a 13:00 h y de 17:00 a 20:00 h.
+
+# -------------------------------------------------------------------
+# PLANTILLA PARA FUTURAS ENTREGAS (Insertar al principio del archivo)
+# -------------------------------------------------------------------
+# - title: "Título de la fotografía"
+#   date: "DD de mes de AAAA"
+#   location: "Provincia de Alicante, España"
+#   orientation: "landscape"
+#   image_1: "images/featured-images/AAAA-MM-DD_nombre-archivo.webp"
+#   alt_1: "Texto alternativo descriptivo | Foto(s) destacada(s) | MarkOWiHu Fotógrafo • markowihu.es"
+#   image_2: ""
+#   alt_2: ""
+#   fotoapp_url: ""
+#   summary: |
+#     Resumen breve de dos frases que se mostrará cuando esta entrega pase al archivo.
+#   story: |
+#     Relato completo que se mostrará mientras esta entrega ocupe el espacio destacado principal.
